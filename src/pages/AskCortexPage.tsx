@@ -9,12 +9,12 @@ export default function AskCortexPage() {
     <div className="max-w-4xl space-y-4">
       <div className="rounded-xl border border-indigo-200 bg-gradient-to-br from-indigo-50/60 via-white to-sky-50/60 p-5 shadow-sm">
         <div className="flex items-center gap-2 text-sm font-bold text-indigo-700">
-          <Sparkles className="h-4 w-4" /> Cortex sales analysis (Cortex Agent SPEND_ENTERPRISE_ANALYST)
+          <Sparkles className="h-4 w-4" /> Cortex spend analysis (Cortex Agent SPEND_ENTERPRISE_ANALYST)
         </div>
         <p className="mt-1 text-sm text-gray-600">
           Ask a question across spend and categories, suppliers and tail spend, contracts and compliance, price harmonization, sourcing savings, non-PO spend and supplier risk. </p>
       </div>
-      <AskCortex topic="general" label="Ask the sales analyst agent" suggestions={SUGGESTIONS} />
+      <AskCortex topic="general" label="Ask the spend analyst agent" suggestions={SUGGESTIONS} />
     </div>
   );
 }
