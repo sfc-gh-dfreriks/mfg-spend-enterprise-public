@@ -1,0 +1,105 @@
+{
+  "pages": {
+    "overview": {
+      "topic": "overview",
+      "suggestions": [
+        "Where is procurement value leaking across the group, and what should we fix first?",
+        "Which entity is the least compliant buyer?"
+      ]
+    },
+    "spend-cube": {
+      "topic": "spend-cube",
+      "suggestions": [
+        "How is spend split by category and buying channel, by entity?",
+        "Which categories are bought without contracts?"
+      ]
+    },
+    "categories": {
+      "topic": "categories",
+      "suggestions": [
+        "Which categories depend on one supplier?",
+        "Which categories grow fastest, and are they on contract?"
+      ]
+    },
+    "suppliers": {
+      "topic": "suppliers",
+      "suggestions": [
+        "Which suppliers serve several entities, and could we consolidate contracts?",
+        "Who are our largest suppliers and how risky are they?"
+      ]
+    },
+    "tail-spend": {
+      "topic": "tail-spend",
+      "suggestions": [
+        "Why does BR01 use so many suppliers?",
+        "How much tail spend could move to catalogues or preferred suppliers?"
+      ]
+    },
+    "contracts": {
+      "topic": "contracts",
+      "suggestions": [
+        "Which contracts expire in Q1 2027 without a sourcing event?",
+        "How much spend is exposed to the renewal wall?"
+      ]
+    },
+    "maverick": {
+      "topic": "maverick",
+      "suggestions": [
+        "Why is MX01 buying off-contract, and in which categories?",
+        "What does off-contract buying cost us above contract price?"
+      ]
+    },
+    "price-harmonization": {
+      "topic": "price-harmonization",
+      "suggestions": [
+        "Why does DE01 pay more for Precision Bearings parts than US01?",
+        "Where would harmonising prices save the most?"
+      ]
+    },
+    "savings": {
+      "topic": "savings",
+      "suggestions": [
+        "Why did the steel savings not show up in PO prices?",
+        "Which sourcing events delivered their awarded savings?"
+      ]
+    },
+    "sourcing": {
+      "topic": "sourcing",
+      "suggestions": [
+        "Which open sourcing events matter most?",
+        "Are we sourcing the categories whose contracts expire soonest?"
+      ]
+    },
+    "non-po": {
+      "topic": "non-po",
+      "suggestions": [
+        "Why does CA01 book so much spend without a PO?",
+        "Which suppliers should be moved onto purchase orders?"
+      ]
+    },
+    "supplier-risk": {
+      "topic": "supplier-risk",
+      "suggestions": [
+        "Which concentrated suppliers are getting riskier?",
+        "How much spend sits with high-risk suppliers?"
+      ]
+    },
+    "esg-diversity": {
+      "topic": "esg-diversity",
+      "suggestions": [
+        "Which suppliers carry a sanctions or ESG red flag, and how much do we spend with them?",
+        "How far are we from the 8% diverse spend target?"
+      ]
+    }
+  },
+  "askCortexPage": {
+    "topic": "general",
+    "suggestions": [
+      "Where is procurement value leaking across the group, and what should the CPO fix first?",
+      "Compare what DE01 and US01 pay Precision Bearings for the same parts.",
+      "Which contracts expire in Q1 2027 and have no sourcing event?",
+      "How concentrated is castings spend, and how risky is the main supplier?",
+      "Which entity books the most indirect spend without a purchase order?"
+    ]
+  }
+}
